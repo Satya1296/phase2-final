@@ -1,0 +1,33 @@
+question_id,baseline_recall_at_10,candidate_pool_recall,reranked_recall_at_10,pool_miss,citation_passed,citation_regenerated,question
+q001,1.0,1.0,1.0,False,True,False,Show me my previous dynamic programming and games submission for Iskander and Drawings.
+q002,1.0,1.0,1.0,False,True,False,Which binary search problem did I solve like Can I Square?
+q003,1.0,1.0,1.0,False,True,False,Find my two pointers string problem Evanescent.
+q004,1.0,1.0,1.0,False,True,False,Show my Favorite Sequence two pointers submission.
+q005,1.0,1.0,1.0,False,True,False,Retrieve my Marenol easy version greedy solution.
+q006,1.0,1.0,1.0,False,True,False,Find my Riptide sorting implementation submission.
+q007,1.0,1.0,1.0,False,True,False,Show my Nikita and Books submission using greedy math and sorting.
+q008,0.0,1.0,1.0,False,True,False,What did I submit for number theory problem Minimal Coprime?
+q009,1.0,1.0,1.0,False,True,False,Show my hashing submission Sublime Sequence.
+q010,0.0,1.0,1.0,False,True,False,Find my Double Strings data structures solution.
+q011,1.0,1.0,1.0,False,True,False,Show my ICPC Balloons submission.
+q012,1.0,1.0,1.0,False,True,False,Which geometry problem about Draw a Square did I solve?
+q013,1.0,1.0,1.0,False,True,False,Find my Lasers geometry problem submission.
+q014,1.0,1.0,1.0,False,True,False,Show my bitmasks solution for Not Quite Latin Square.
+q015,1.0,1.0,1.0,False,True,False,Find my Odd One Out bitmasks problem.
+q016,0.0,1.0,1.0,False,True,False,Show my MEX Partition math submission.
+q017,0.0,1.0,1.0,False,True,False,Find my MEX rose greedy submission.
+q018,1.0,1.0,1.0,False,True,False,Show my Isamatdin and His Magic Wand constructive sorting problem.
+q019,1.0,1.0,1.0,False,True,False,Find my Alternating Sum of Numbers solution.
+q020,1.0,1.0,1.0,False,True,False,Retrieve my Shizuku Hoshikawa and Farm Legs math submission.
+q021,0.0,0.0,0.0,True,True,False,Show my Make it White greedy string submission.
+q022,0.0,1.0,1.0,False,True,False,Find my Robin Helps greedy submission.
+q023,0.0,0.0,0.0,True,True,False,Show my Don't Try to Count string brute force submission.
+q024,0.0,1.0,1.0,False,True,False,Retrieve my Yogurt Sale math solution.
+q025,0.0,1.0,1.0,False,True,False,Show my Circle of Apple Trees greedy sorting submission.
+q026,1.0,1.0,1.0,False,True,False,Find my Equal Occurrences submission.
+q027,0.0,0.0,0.0,True,True,False,Show my Unconventional Pairs sorting greedy submission.
+q028,0.0,1.0,1.0,False,True,False,Find my Advantage sorting data structures submission.
+q029,0.0,0.0,0.0,True,True,False,Show my Cypher strings implementation submission.
+q030,0.0,0.0,0.0,True,True,False,Retrieve my Clock Conversion math implementation problem.
+q031,0.0,1.0,1.0,False,True,False,Show my Different String submission.
+q032,0.0,0.0,0.0,True,True,False,Find my Difficult Contest constructive strings sorting solution.

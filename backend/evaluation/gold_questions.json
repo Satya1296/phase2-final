@@ -1,0 +1,264 @@
+{
+  "dataset_version": "1.0",
+  "user_id": "usr_15df84096e1a",
+  "username": "josh",
+  "description": "Gold RAG evaluation dataset built strictly from real synced Codeforces submissions in backend/data/app.db (zero fabricated IDs).",
+  "questions": [
+    {
+      "question_id": "q001",
+      "question": "Show me my previous dynamic programming and games submission for Iskander and Drawings.",
+      "expected_submission_ids": ["382577959"],
+      "expected_problem_ids": ["2244A"],
+      "tags": ["dp", "games", "greedy", "strings"],
+      "explanation": "Iskander and Drawings (2244A) is the user's accepted dp/games Codeforces submission."
+    },
+    {
+      "question_id": "q002",
+      "question": "Which binary search problem did I solve like Can I Square?",
+      "expected_submission_ids": ["341700955"],
+      "expected_problem_ids": ["1915C"],
+      "tags": ["binary search", "implementation"],
+      "explanation": "Can I Square? (1915C) is an accepted binary search submission."
+    },
+    {
+      "question_id": "q003",
+      "question": "Find my two pointers string problem Evanescent.",
+      "expected_submission_ids": ["385588003"],
+      "expected_problem_ids": ["2254B"],
+      "tags": ["implementation", "strings", "two pointers"],
+      "explanation": "Evanescent (2254B) uses strings and two pointers."
+    },
+    {
+      "question_id": "q004",
+      "question": "Show my Favorite Sequence two pointers submission.",
+      "expected_submission_ids": ["344891202"],
+      "expected_problem_ids": ["1462A"],
+      "tags": ["implementation", "two pointers"],
+      "explanation": "Favorite Sequence (1462A) is tagged two pointers and implementation."
+    },
+    {
+      "question_id": "q005",
+      "question": "Retrieve my Marenol easy version greedy solution.",
+      "expected_submission_ids": ["385626744"],
+      "expected_problem_ids": ["2254C1"],
+      "tags": ["greedy"],
+      "explanation": "Marenol (easy version) (2254C1) is an accepted greedy submission."
+    },
+    {
+      "question_id": "q006",
+      "question": "Find my Riptide sorting implementation submission.",
+      "expected_submission_ids": ["385565149"],
+      "expected_problem_ids": ["2254A"],
+      "tags": ["implementation", "sortings"],
+      "explanation": "Riptide (2254A) is tagged implementation and sortings."
+    },
+    {
+      "question_id": "q007",
+      "question": "Show my Nikita and Books submission using greedy math and sorting.",
+      "expected_submission_ids": ["382641703"],
+      "expected_problem_ids": ["2244B"],
+      "tags": ["greedy", "math", "sortings"],
+      "explanation": "Nikita and Books (2244B) matches greedy, math, and sortings."
+    },
+    {
+      "question_id": "q008",
+      "question": "What did I submit for number theory problem Minimal Coprime?",
+      "expected_submission_ids": ["340566040"],
+      "expected_problem_ids": ["2063A"],
+      "tags": ["math", "number theory"],
+      "explanation": "Minimal Coprime (2063A) is the user's accepted number theory problem."
+    },
+    {
+      "question_id": "q009",
+      "question": "Show my hashing submission Sublime Sequence.",
+      "expected_submission_ids": ["345222090"],
+      "expected_problem_ids": ["2148A"],
+      "tags": ["brute force", "hashing", "math"],
+      "explanation": "Sublime Sequence (2148A) is tagged hashing."
+    },
+    {
+      "question_id": "q010",
+      "question": "Find my Double Strings data structures solution.",
+      "expected_submission_ids": ["340696749"],
+      "expected_problem_ids": ["1703D"],
+      "tags": ["brute force", "data structures", "strings"],
+      "explanation": "Double Strings (1703D) is a 1100-rated data structures submission."
+    },
+    {
+      "question_id": "q011",
+      "question": "Show my ICPC Balloons submission.",
+      "expected_submission_ids": ["340692257"],
+      "expected_problem_ids": ["1703B"],
+      "tags": ["data structures", "implementation"],
+      "explanation": "ICPC Balloons (1703B) is tagged data structures."
+    },
+    {
+      "question_id": "q012",
+      "question": "Which geometry problem about Draw a Square did I solve?",
+      "expected_submission_ids": ["342014194"],
+      "expected_problem_ids": ["2074A"],
+      "tags": ["geometry", "implementation"],
+      "explanation": "Draw a Square (2074A) is a geometry submission."
+    },
+    {
+      "question_id": "q013",
+      "question": "Find my Lasers geometry problem submission.",
+      "expected_submission_ids": ["338425919"],
+      "expected_problem_ids": ["2148B"],
+      "tags": ["geometry"],
+      "explanation": "Lasers (2148B) is tagged geometry."
+    },
+    {
+      "question_id": "q014",
+      "question": "Show my bitmasks solution for Not Quite Latin Square.",
+      "expected_submission_ids": ["339813527"],
+      "expected_problem_ids": ["1915B"],
+      "tags": ["bitmasks", "brute force", "implementation"],
+      "explanation": "Not Quite Latin Square (1915B) is tagged bitmasks."
+    },
+    {
+      "question_id": "q015",
+      "question": "Find my Odd One Out bitmasks problem.",
+      "expected_submission_ids": ["339812860"],
+      "expected_problem_ids": ["1915A"],
+      "tags": ["bitmasks", "implementation"],
+      "explanation": "Odd One Out (1915A) is tagged bitmasks."
+    },
+    {
+      "question_id": "q016",
+      "question": "Show my MEX Partition math submission.",
+      "expected_submission_ids": ["344674470"],
+      "expected_problem_ids": ["2160A"],
+      "tags": ["math"],
+      "explanation": "MEX Partition (2160A) is an accepted math problem."
+    },
+    {
+      "question_id": "q017",
+      "question": "Find my MEX rose greedy submission.",
+      "expected_submission_ids": ["340546300"],
+      "expected_problem_ids": ["2149C"],
+      "tags": ["greedy"],
+      "explanation": "MEX rose (2149C) is a 900-rated greedy problem."
+    },
+    {
+      "question_id": "q018",
+      "question": "Show my Isamatdin and His Magic Wand constructive sorting problem.",
+      "expected_submission_ids": ["346488563"],
+      "expected_problem_ids": ["2167C"],
+      "tags": ["constructive algorithms", "greedy", "implementation", "sortings"],
+      "explanation": "Isamatdin and His Magic Wand! (2167C) is accepted."
+    },
+    {
+      "question_id": "q019",
+      "question": "Find my Alternating Sum of Numbers solution.",
+      "expected_submission_ids": ["346992606"],
+      "expected_problem_ids": ["2010A"],
+      "tags": ["brute force", "implementation", "math"],
+      "explanation": "Alternating Sum of Numbers (2010A) is accepted."
+    },
+    {
+      "question_id": "q020",
+      "question": "Retrieve my Shizuku Hoshikawa and Farm Legs math submission.",
+      "expected_submission_ids": ["349875068"],
+      "expected_problem_ids": ["2171A"],
+      "tags": ["brute force", "math"],
+      "explanation": "Shizuku Hoshikawa and Farm Legs (2171A) is accepted."
+    },
+    {
+      "question_id": "q021",
+      "question": "Show my Make it White greedy string submission.",
+      "expected_submission_ids": ["342782958"],
+      "expected_problem_ids": ["1927A"],
+      "tags": ["greedy", "strings"],
+      "explanation": "Make it White (1927A) is accepted."
+    },
+    {
+      "question_id": "q022",
+      "question": "Find my Robin Helps greedy submission.",
+      "expected_submission_ids": ["344519907"],
+      "expected_problem_ids": ["2014A"],
+      "tags": ["greedy", "implementation"],
+      "explanation": "Robin Helps (2014A) is accepted."
+    },
+    {
+      "question_id": "q023",
+      "question": "Show my Don't Try to Count string brute force submission.",
+      "expected_submission_ids": ["343895827"],
+      "expected_problem_ids": ["1881A"],
+      "tags": ["brute force", "strings"],
+      "explanation": "Don't Try to Count (1881A) is accepted."
+    },
+    {
+      "question_id": "q024",
+      "question": "Retrieve my Yogurt Sale math solution.",
+      "expected_submission_ids": ["343725413"],
+      "expected_problem_ids": ["1955A"],
+      "tags": ["math"],
+      "explanation": "Yogurt Sale (1955A) is accepted."
+    },
+    {
+      "question_id": "q025",
+      "question": "Show my Circle of Apple Trees greedy sorting submission.",
+      "expected_submission_ids": ["343064854"],
+      "expected_problem_ids": ["2153A"],
+      "tags": ["greedy", "sortings"],
+      "explanation": "Circle of Apple Trees (2153A) is accepted."
+    },
+    {
+      "question_id": "q026",
+      "question": "Find my Equal Occurrences submission.",
+      "expected_submission_ids": ["342464061"],
+      "expected_problem_ids": ["2146A"],
+      "tags": ["brute force", "greedy", "implementation"],
+      "explanation": "Equal Occurrences (2146A) is accepted."
+    },
+    {
+      "question_id": "q027",
+      "question": "Show my Unconventional Pairs sorting greedy submission.",
+      "expected_submission_ids": ["340403680"],
+      "expected_problem_ids": ["2149B"],
+      "tags": ["greedy", "sortings"],
+      "explanation": "Unconventional Pairs (2149B) is accepted."
+    },
+    {
+      "question_id": "q028",
+      "question": "Find my Advantage sorting data structures submission.",
+      "expected_submission_ids": ["340292994"],
+      "expected_problem_ids": ["1760C"],
+      "tags": ["data structures", "implementation", "sortings"],
+      "explanation": "Advantage (1760C) is accepted."
+    },
+    {
+      "question_id": "q029",
+      "question": "Show my Cypher strings implementation submission.",
+      "expected_submission_ids": ["340693968"],
+      "expected_problem_ids": ["1703C"],
+      "tags": ["brute force", "implementation", "strings"],
+      "explanation": "Cypher (1703C) is accepted."
+    },
+    {
+      "question_id": "q030",
+      "question": "Retrieve my Clock Conversion math implementation problem.",
+      "expected_submission_ids": ["339653397"],
+      "expected_problem_ids": ["1950C"],
+      "tags": ["implementation", "math"],
+      "explanation": "Clock Conversion (1950C) is accepted."
+    },
+    {
+      "question_id": "q031",
+      "question": "Show my Different String submission.",
+      "expected_submission_ids": ["339650800"],
+      "expected_problem_ids": ["1971B"],
+      "tags": ["implementation", "strings"],
+      "explanation": "Different String (1971B) is accepted."
+    },
+    {
+      "question_id": "q032",
+      "question": "Find my Difficult Contest constructive strings sorting solution.",
+      "expected_submission_ids": ["334151979"],
+      "expected_problem_ids": ["2125A"],
+      "tags": ["constructive algorithms", "implementation", "sortings", "strings"],
+      "explanation": "Difficult Contest (2125A) is accepted."
+    }
+  ]
+}

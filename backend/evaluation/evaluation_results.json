@@ -1,0 +1,1048 @@
+{
+  "evaluated_at": "2026-12-19 06:40 UTC",
+  "user_id": "usr_15df84096e1a",
+  "gold_questions_count": 32,
+  "candidate_pool_size": 40,
+  "top_k": 10,
+  "reranker_active": true,
+  "reranker_status": "active:cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "baseline_recall_at_10": 0.5312,
+  "candidate_pool_recall": 0.8125,
+  "reranked_recall_at_10": 0.8125,
+  "absolute_improvement": 0.2813,
+  "percentage_improvement": 52.96,
+  "target_recall_met": true,
+  "citation_passed_count": 32,
+  "citation_regenerated_count": 0,
+  "citation_pass_rate_percent": 100.0,
+  "per_question_results": [
+    {
+      "question_id": "q001",
+      "question": "Show me my previous dynamic programming and games submission for Iskander and Drawings.",
+      "expected_submission_ids": [
+        "382577959"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "382577959"
+      ],
+      "reranked_top10_ids": [
+        "382577959"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q002",
+      "question": "Which binary search problem did I solve like Can I Square?",
+      "expected_submission_ids": [
+        "341700955"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "341700955",
+        "341699191"
+      ],
+      "reranked_top10_ids": [
+        "341700955",
+        "341699191"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q003",
+      "question": "Find my two pointers string problem Evanescent.",
+      "expected_submission_ids": [
+        "385588003"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "354722693",
+        "350347670",
+        "350097325"
+      ],
+      "reranked_top10_ids": [
+        "385588003",
+        "385583048",
+        "344891202",
+        "340696749",
+        "345059982",
+        "339650800",
+        "356063243",
+        "356064556",
+        "356063583",
+        "340693968"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q004",
+      "question": "Show my Favorite Sequence two pointers submission.",
+      "expected_submission_ids": [
+        "344891202"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "344891202"
+      ],
+      "reranked_top10_ids": [
+        "344891202",
+        "385588003",
+        "385583048"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q005",
+      "question": "Retrieve my Marenol easy version greedy solution.",
+      "expected_submission_ids": [
+        "385626744"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "349474485",
+        "349280042"
+      ],
+      "reranked_top10_ids": [
+        "385626744",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884",
+        "340546300",
+        "349474485",
+        "356064556",
+        "340458630",
+        "344519907"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q006",
+      "question": "Find my Riptide sorting implementation submission.",
+      "expected_submission_ids": [
+        "385565149"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "352719012",
+        "350347670",
+        "350215911",
+        "350097325"
+      ],
+      "reranked_top10_ids": [
+        "385565149",
+        "385554463",
+        "346488563",
+        "346252460",
+        "346213880",
+        "346193898",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q007",
+      "question": "Show my Nikita and Books submission using greedy math and sorting.",
+      "expected_submission_ids": [
+        "382641703"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "382577959",
+        "357676141",
+        "356064556",
+        "356063583",
+        "356063243"
+      ],
+      "reranked_top10_ids": [
+        "382641703",
+        "382639126",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884",
+        "349474485",
+        "346488563",
+        "346252460",
+        "346193898"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q008",
+      "question": "What did I submit for number theory problem Minimal Coprime?",
+      "expected_submission_ids": [
+        "340566040"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "382641703",
+        "382639126",
+        "357676141",
+        "354722693",
+        "350097325",
+        "349875068",
+        "349741679",
+        "349592289",
+        "348505566",
+        "347739879"
+      ],
+      "reranked_top10_ids": [
+        "340566040",
+        "346992606",
+        "341145183",
+        "339643099",
+        "339643837",
+        "357676141",
+        "339655954",
+        "342306822",
+        "341281434",
+        "346193898"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q009",
+      "question": "Show my hashing submission Sublime Sequence.",
+      "expected_submission_ids": [
+        "345222090"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "345222090"
+      ],
+      "reranked_top10_ids": [
+        "345222090"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q010",
+      "question": "Find my Double Strings data structures solution.",
+      "expected_submission_ids": [
+        "340696749"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "354722693",
+        "350347670",
+        "350097325"
+      ],
+      "reranked_top10_ids": [
+        "340696749",
+        "345059982",
+        "339650800",
+        "356063583",
+        "385588003",
+        "356064556",
+        "349280042",
+        "346213880",
+        "356063243",
+        "340693968"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q011",
+      "question": "Show my ICPC Balloons submission.",
+      "expected_submission_ids": [
+        "340692257"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "340692257"
+      ],
+      "reranked_top10_ids": [
+        "340692257"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q012",
+      "question": "Which geometry problem about Draw a Square did I solve?",
+      "expected_submission_ids": [
+        "342014194"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "342014194"
+      ],
+      "reranked_top10_ids": [
+        "342014194"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q013",
+      "question": "Find my Lasers geometry problem submission.",
+      "expected_submission_ids": [
+        "338425919"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "338425919"
+      ],
+      "reranked_top10_ids": [
+        "338425919"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q014",
+      "question": "Show my bitmasks solution for Not Quite Latin Square.",
+      "expected_submission_ids": [
+        "339813527"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "339813527",
+        "339812860"
+      ],
+      "reranked_top10_ids": [
+        "339813527",
+        "339812860"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q015",
+      "question": "Find my Odd One Out bitmasks problem.",
+      "expected_submission_ids": [
+        "339812860"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "339813527",
+        "339812860"
+      ],
+      "reranked_top10_ids": [
+        "339812860",
+        "339813527"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q016",
+      "question": "Show my MEX Partition math submission.",
+      "expected_submission_ids": [
+        "344674470"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "382641703",
+        "382639126",
+        "357676141",
+        "354722693",
+        "350097325",
+        "349875068",
+        "349741679",
+        "349592289",
+        "348505566",
+        "347739879"
+      ],
+      "reranked_top10_ids": [
+        "344674470",
+        "343322437",
+        "354722693",
+        "346193898",
+        "340379533",
+        "342306822",
+        "341142776",
+        "340566040",
+        "341281434",
+        "347739879"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q017",
+      "question": "Find my MEX rose greedy submission.",
+      "expected_submission_ids": [
+        "340546300"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "349474485",
+        "349280042"
+      ],
+      "reranked_top10_ids": [
+        "340546300",
+        "340458630",
+        "340546189",
+        "385626744",
+        "356064556",
+        "344519907",
+        "345220609",
+        "344221208",
+        "340725611",
+        "356063583"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q018",
+      "question": "Show my Isamatdin and His Magic Wand constructive sorting problem.",
+      "expected_submission_ids": [
+        "346488563"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "349474485",
+        "349135374",
+        "346837573",
+        "346488563",
+        "346252460",
+        "346213880"
+      ],
+      "reranked_top10_ids": [
+        "346488563",
+        "346252460",
+        "338457772",
+        "338454259",
+        "338451182",
+        "338441196",
+        "338447069",
+        "339649941",
+        "334151979",
+        "334151538"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q019",
+      "question": "Find my Alternating Sum of Numbers solution.",
+      "expected_submission_ids": [
+        "346992606"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "346992606"
+      ],
+      "reranked_top10_ids": [
+        "346992606"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q020",
+      "question": "Retrieve my Shizuku Hoshikawa and Farm Legs math submission.",
+      "expected_submission_ids": [
+        "349875068"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "382641703",
+        "382639126",
+        "357676141",
+        "354722693",
+        "350097325",
+        "349875068",
+        "349741679",
+        "349592289",
+        "348505566",
+        "347739879"
+      ],
+      "reranked_top10_ids": [
+        "349875068",
+        "342306822",
+        "382641703",
+        "340379533",
+        "347739879",
+        "341148163",
+        "341281434",
+        "339643099",
+        "382639126",
+        "341142776"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q021",
+      "question": "Show my Make it White greedy string submission.",
+      "expected_submission_ids": [
+        "342782958"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "385588003",
+        "385583048",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103"
+      ],
+      "reranked_top10_ids": [
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "349280042",
+        "382577959",
+        "385626744",
+        "344519907",
+        "345220609",
+        "344221208"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q022",
+      "question": "Find my Robin Helps greedy submission.",
+      "expected_submission_ids": [
+        "344519907"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "349474485",
+        "349280042"
+      ],
+      "reranked_top10_ids": [
+        "344519907",
+        "344518467",
+        "340546300",
+        "385626744",
+        "356064556",
+        "340458630",
+        "340546189",
+        "340725611",
+        "356063583",
+        "340725317"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q023",
+      "question": "Show my Don't Try to Count string brute force submission.",
+      "expected_submission_ids": [
+        "343895827"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "385565149",
+        "385554463",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "354722693"
+      ],
+      "reranked_top10_ids": [
+        "349280042",
+        "345220609",
+        "345222090",
+        "346992606",
+        "349875068",
+        "350215911",
+        "346040070",
+        "345912650",
+        "345767973",
+        "356063583"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q024",
+      "question": "Retrieve my Yogurt Sale math solution.",
+      "expected_submission_ids": [
+        "343725413"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "382641703",
+        "382639126",
+        "357676141",
+        "354722693",
+        "350097325",
+        "349875068",
+        "349741679",
+        "349592289",
+        "348505566",
+        "347739879"
+      ],
+      "reranked_top10_ids": [
+        "343725413",
+        "339655954",
+        "382641703",
+        "346193898",
+        "341142776",
+        "342306822",
+        "349875068",
+        "340379533",
+        "382639126",
+        "339643099"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q025",
+      "question": "Show my Circle of Apple Trees greedy sorting submission.",
+      "expected_submission_ids": [
+        "343064854"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103"
+      ],
+      "reranked_top10_ids": [
+        "343064854",
+        "342943891",
+        "342936865",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884",
+        "349474485",
+        "382641703",
+        "382639126"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q026",
+      "question": "Find my Equal Occurrences submission.",
+      "expected_submission_ids": [
+        "342464061"
+      ],
+      "baseline_recall_at_10": 1.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "342464061"
+      ],
+      "reranked_top10_ids": [
+        "342464061"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q027",
+      "question": "Show my Unconventional Pairs sorting greedy submission.",
+      "expected_submission_ids": [
+        "340403680"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385626744",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103"
+      ],
+      "reranked_top10_ids": [
+        "340725611",
+        "340725317",
+        "340724527",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884",
+        "349474485",
+        "343064854",
+        "342943891"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q028",
+      "question": "Find my Advantage sorting data structures submission.",
+      "expected_submission_ids": [
+        "340292994"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "349474485",
+        "349135374",
+        "346837573",
+        "346488563",
+        "346252460",
+        "346213880"
+      ],
+      "reranked_top10_ids": [
+        "340292994",
+        "339649941",
+        "339863352",
+        "346213880",
+        "340725611",
+        "340271571",
+        "340403680",
+        "340296109",
+        "341068117",
+        "346193898"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q029",
+      "question": "Show my Cypher strings implementation submission.",
+      "expected_submission_ids": [
+        "340693968"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "385565149",
+        "385554463",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "354722693"
+      ],
+      "reranked_top10_ids": [
+        "345059982",
+        "385588003",
+        "385583048",
+        "350097325",
+        "349741679",
+        "349592289",
+        "350347670",
+        "345513003",
+        "344732608",
+        "344891202"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q030",
+      "question": "Retrieve my Clock Conversion math implementation problem.",
+      "expected_submission_ids": [
+        "339653397"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "357676141",
+        "354722693",
+        "352719012",
+        "350347670"
+      ],
+      "reranked_top10_ids": [
+        "346992606",
+        "350097325",
+        "349741679",
+        "349592289",
+        "348505566",
+        "344891202",
+        "345059982",
+        "385588003",
+        "385565149",
+        "385554463"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q031",
+      "question": "Show my Different String submission.",
+      "expected_submission_ids": [
+        "339650800"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 1.0,
+      "reranked_recall_at_10": 1.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243",
+        "356063103",
+        "354722693",
+        "350347670",
+        "350097325"
+      ],
+      "reranked_top10_ids": [
+        "339650800",
+        "345059982",
+        "340696749",
+        "349280042",
+        "356064556",
+        "340564144",
+        "340681654",
+        "346213880",
+        "334151979",
+        "342782958"
+      ],
+      "pool_miss": false,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    },
+    {
+      "question_id": "q032",
+      "question": "Find my Difficult Contest constructive strings sorting solution.",
+      "expected_submission_ids": [
+        "334151979"
+      ],
+      "baseline_recall_at_10": 0.0,
+      "candidate_pool_recall": 0.0,
+      "reranked_recall_at_10": 0.0,
+      "baseline_top10_ids": [
+        "385588003",
+        "385583048",
+        "385565149",
+        "385554463",
+        "382641703",
+        "382639126",
+        "382577959",
+        "356064556",
+        "356063583",
+        "356063243"
+      ],
+      "reranked_top10_ids": [
+        "346488563",
+        "346252460",
+        "346213880",
+        "345059982",
+        "340725611",
+        "385565149",
+        "349135374",
+        "346837573",
+        "345377495",
+        "345222884"
+      ],
+      "pool_miss": true,
+      "citation_passed": true,
+      "citation_regenerated": false,
+      "unsupported_ids_initial": []
+    }
+  ]
+}
